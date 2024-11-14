@@ -1,5 +1,5 @@
 # 
-![image](https://github.com/user-attachments/assets/4e15c5ec-78b3-4050-bf34-29854ba433eb width=30)
+![free-icon-collaborative-innovation-network-11743090](https://github.com/user-attachments/assets/b4b9fe39-2272-46d1-ba7e-1d0ce2f125b9)
 SyncDay wiki
 
 ## 01. 소개
