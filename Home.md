@@ -1,4 +1,6 @@
-# SyncDay wiki
+# 
+![image](https://github.com/user-attachments/assets/4e15c5ec-78b3-4050-bf34-29854ba433eb)
+SyncDay wiki
 
 ## 01. 소개
 Syncity는 "Sync(동기화)"와 "Day(일)"의 결합으로, 하루의 일정과 목표를 실시간으로 동기화해 효과적으로 관리할 수 있는 시스템입니다.
