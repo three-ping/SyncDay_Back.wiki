@@ -1,5 +1,5 @@
 # 
-![image](https://github.com/user-attachments/assets/4e15c5ec-78b3-4050-bf34-29854ba433eb)
+![image](https://github.com/user-attachments/assets/4e15c5ec-78b3-4050-bf34-29854ba433eb width=30)
 SyncDay wiki
 
 ## 01. 소개
